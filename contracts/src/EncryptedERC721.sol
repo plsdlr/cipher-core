@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: UNLICENSED
+// SPDX-License-Identifier: AGPL-3.0-only
 pragma solidity ^0.8.13;
 
 import {Groth16Verifier as EcdhPoseidonVerifier} from "./groth16_verifier_ecdh_poseidon_transfer_key_derivation.sol";

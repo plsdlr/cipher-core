@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: UNLICENSED
+// SPDX-License-Identifier: AGPL-3.0-only
 pragma solidity ^0.8.13;
 import {EncryptedERC721} from "./EncryptedERC721.sol";
 import {Owned} from "../lib/solmate/src/auth/Owned.sol";
