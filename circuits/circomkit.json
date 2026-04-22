@@ -1,0 +1,7 @@
+{
+  "include": [
+    "node_modules/circomlib/circuits",
+    "circuits",
+    "node_modules"
+  ]
+}

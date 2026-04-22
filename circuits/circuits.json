@@ -1,0 +1,27 @@
+{
+  "add-new-data-encrypt-with-check": {
+    "file": "verification-encoded-data",
+    "template": "AddNewDataEncryptWithOptionalCheck",
+    "params": [],
+    "pubs": [
+      "newComputedCipherText",
+      "oldComputedCipherText",
+      "newReciverPublicKey",
+      "newNonce",
+      "myPublicKey",
+      "enableOneValueCheck"
+    ]
+  },
+  "ecdh-poseidon-key-derivation-cipher-transfer": {
+    "file": "ecdh-poseidon-cipher",
+    "template": "EcdhPoseidonCipherKeyDerivationTransfer",
+    "params": [],
+    "pubs": [
+      "newComputedCipherText",
+      "oldComputedCipherText",
+      "newReciverPublicKey",
+      "newNonce",
+      "myPublicKey"
+    ]
+  }
+}

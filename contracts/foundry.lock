@@ -1,0 +1,11 @@
+{
+  "lib/forge-std": {
+    "rev": "624bef6975225248ec13fc697fb3208571760965"
+  },
+  "lib/solady": {
+    "rev": "90db92ce173856605d24a554969f2c67cadbc7e9"
+  },
+  "lib/solmate": {
+    "rev": "89365b880c4f3c786bdd453d4b8e8fe410344a69"
+  }
+}

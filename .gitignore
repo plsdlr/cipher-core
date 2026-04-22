@@ -1,0 +1,19 @@
+# Circuit build artifacts
+circuits/build/
+circuits/ptau/
+circuits/node_modules/
+circuits/circuits/test/
+circuits/package-lock.json
+
+# Contracts
+contracts/out/
+contracts/cache/
+contracts/broadcast/
+contracts/deploymentLogs/
+
+# Environment
+.env
+**/.env
+
+# Misc
+node_modules/

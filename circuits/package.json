@@ -1,0 +1,19 @@
+{
+  "name": "cipher-circuits",
+  "version": "0.1.0",
+  "description": "ZK circuits for on-chain encrypted metadata with ECDH key exchange",
+  "scripts": {
+    "build:transfer": "node scripts/buildEcdhPoseidonKeyDerivation.js",
+    "build:recipher": "node scripts/buildAddNewDataEncryptWithCheck.js",
+    "generate-proofs": "node generateProofData.js"
+  },
+  "dependencies": {
+    "@zk-kit/baby-jubjub": "^1.0.3",
+    "@zk-kit/eddsa-poseidon": "^1.1.0",
+    "@zk-kit/poseidon-cipher": "^0.3.2",
+    "@zk-kit/utils": "^1.2.1",
+    "circomkit": "^0.3.2",
+    "circomlib": "^2.0.5",
+    "snarkjs": "^0.7.5"
+  }
+}
