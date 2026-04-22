@@ -1,4 +1,4 @@
-# cipher
+# cipher core
 
 This is the repo of cipher, an artwork by Paul Seidler. If you are interested in experimenting with ZK-encrypted data on-chain, head over to the
 [`Geheimnis Repository`](https://github.com/plsdlr/geheimnis), which is a better starting point because it generates clean circuits and contracts.
